@@ -1,0 +1,68 @@
+{
+  "id": "e338e828-911f-4f4d-9455-b3578f73d4d4",
+  "templateId": null,
+  "displayName": "CA400-CSB-L1-BreakGlass-IdentityProtection-AnyApp-AnyPlatform-StrengthBreakGlass-v1.0",
+  "createdDateTime": "2026-08-13T19:46:20.1184357Z",
+  "modifiedDateTime": null,
+  "state": "disabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "agents": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAgentActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [
+        "0a48175f-4eaf-4169-9f45-297c4d3332c1"
+      ],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('e338e828-911f-4f4d-9455-b3578f73d4d4')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": {
+      "id": "8ec250d6-565c-4350-b847-5f5f17aba367",
+      "createdDateTime": "2026-08-13T19:45:50.6387753Z",
+      "modifiedDateTime": "2026-08-13T19:45:50.6387753Z",
+      "displayName": "BreakGlass",
+      "description": "",
+      "policyType": "custom",
+      "requirementsSatisfied": "mfa",
+      "allowedCombinations": [
+        "fido2"
+      ],
+      "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('e338e828-911f-4f4d-9455-b3578f73d4d4')/grantControls/authenticationStrength/combinationConfigurations",
+      "combinationConfigurations": []
+    }
+  }
+}
