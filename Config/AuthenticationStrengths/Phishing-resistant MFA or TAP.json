@@ -1,0 +1,18 @@
+{
+  "id": "56e16de2-f517-451c-a0b4-5ae74bd4de12",
+  "createdDateTime": "2026-08-13T19:45:51.3352802Z",
+  "modifiedDateTime": "2026-08-13T19:45:51.3352802Z",
+  "displayName": "Phishing-resistant MFA or TAP",
+  "description": "Phishing-resistant MFA or TAP",
+  "policyType": "custom",
+  "requirementsSatisfied": "mfa",
+  "allowedCombinations": [
+    "windowsHelloForBusiness",
+    "fido2",
+    "x509CertificateMultiFactor",
+    "temporaryAccessPassOneTime",
+    "temporaryAccessPassMultiUse"
+  ],
+  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('56e16de2-f517-451c-a0b4-5ae74bd4de12')/combinationConfigurations",
+  "combinationConfigurations": []
+}

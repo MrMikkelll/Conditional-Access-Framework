@@ -1,0 +1,226 @@
+{
+  "TenantId": "492b7af1-cfe6-41ca-83eb-0d330f385dba",
+  "Organization": "Cloud Shield ",
+  "Objects": [
+    {
+      "DisplayName": "BreakGlass",
+      "Id": "8ec250d6-565c-4350-b847-5f5f17aba367",
+      "Type": "AuthenticationStrength"
+    },
+    {
+      "DisplayName": "Phishing-resistant MFA or TAP",
+      "Id": "56e16de2-f517-451c-a0b4-5ae74bd4de12",
+      "Type": "AuthenticationStrength"
+    },
+    {
+      "DisplayName": "CA-SVC-IntSvcAcc-ServiceAccounts",
+      "Id": "cf41db34-e59a-4afa-9dd2-2bce10aa5185",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "CA000-GLB-BGA-EmergencyAccess-EXCL",
+      "Id": "2831bb2f-c42a-47fc-b561-b979fc93ee8d",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "CA303-SVC-IntSvcAcc-AllApps-AnyOS-AnyCli-AnyLoc-ContAccEval-EXCL",
+      "Id": "60f9120a-fccf-46f1-805b-c3de23530d18",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA000-Global-MFA - Exclude",
+      "Id": "2e3ea6ed-e814-46b0-903c-7567740334ad",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA001-Global-RegisterSecurityInfo - Exclude",
+      "Id": "24cb13d3-9a46-4054-b2f1-0bead95d128c",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA002-Global-HighUserRisk-RiskRemediation - Exclude",
+      "Id": "6281dbfa-6f49-43d8-8cf1-86a29d5a8246",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA003-Global-HighSignInRisk-BLOCK - Exclude",
+      "Id": "5f5c87d9-f4c4-4568-91aa-93c00fda2b2c",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA004-Global-AdminPortals-StrengthMFA - Exclude",
+      "Id": "914ae2fc-4f89-45cc-901b-61aaddb1c582",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA020-Global-Unmanaged-SigninFrequency - Exclude",
+      "Id": "cca198b9-2e2b-46b8-9940-d8cdcb383691",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA021-Global-Unmanaged-PersistentBrowser - Exclude",
+      "Id": "0d1d1481-4acb-4e68-bde1-687af4673a15",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA030-Global-LegacyAuthentication-BLOCK - Exclude",
+      "Id": "d9a04a4c-23d8-440e-846c-d474c57a72e0",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA031-Global-AuthenticationTransfer-BLOCK - Exclude",
+      "Id": "fe600b6f-10bd-447a-a153-39084bd3b126",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA032-Global-DeviceCodeFlow-BLOCK - Exclude",
+      "Id": "e246c8da-6104-4064-b75e-8d3c96f666da",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA033-Global-BlockUnwantedPlatforms - Exclude",
+      "Id": "181de037-ac7d-496b-bfd6-9754ad37bd09",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA034-Global-HighRiskCountries-BLOCK - Exclude",
+      "Id": "b9de4c43-43c4-4bc1-951f-5a2e793b9a8f",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA050-Global-RegisterOrJoin - Exclude",
+      "Id": "6a96675e-72be-41f4-8f48-a8bf684b8b21",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA060-Global-Browser-Unmanaged-AppEnforceRestrictions - Exclude",
+      "Id": "440a04d4-17f5-4f16-b93c-7145cfee44a2",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA100-Admins-Strength_PhishingResistantMFA - Exclude",
+      "Id": "d06e307e-0dcd-48e6-a50d-23ad6f24cfd5",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA101-Admins-RegisterSecurityInfo - Exclude",
+      "Id": "62586ed6-61d9-4908-acbb-38e78cf4e672",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA120-Admins-SigninFrequency - Exclude",
+      "Id": "9d9d9172-115d-4e69-bd77-9c9b5d5588a7",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA121-Admins-PersistentBrowser - Exclude",
+      "Id": "2bd381af-5071-4f49-8e2a-38d3a8cd3269",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA122-Admins-DisableResilience - Exclude",
+      "Id": "43a8bbb9-47ba-4ac8-b54b-3f7e6de581d1",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA250-Users-Windows-RequireCompliantDevice - Exclude",
+      "Id": "c38b40c3-a01d-4f26-ba55-ca08b8e8cbb5",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA251-Users-MacOS-RequireCompliantDevice - Exclude",
+      "Id": "95ac52f5-10a9-44ed-97c7-2a9bce2cfdda",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA252-Users-Android-RequireCompliantDevice - Exclude",
+      "Id": "7c75bc75-792a-4ef9-a486-caaeefe0f516",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA253-Users-IOS-RequireCompliantDevice - Exclude",
+      "Id": "fcc2485b-0983-46f4-b97d-dd144ab63e10",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA260-Users-Android-Unmanaged-AppProtection - Exclude",
+      "Id": "72a3bf8d-27ee-4d0c-923e-1f902b2d1d06",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA261-Users-iOS-Unmanaged-AppProtection - Exclude",
+      "Id": "90692415-4f55-48b1-8c58-2d3856c3c22c",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA300-Guests-StrengthMFA - Exclude",
+      "Id": "c7002487-8a98-4ac3-ac32-db915225bafb",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA301-Guests-HighUserRisk-BLOCK - Exclude",
+      "Id": "aeb0b7bf-85f1-4641-9814-2deb5e369496",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA320-Guests-SigninFrequency - Exclude",
+      "Id": "de489997-4dd0-46ef-a90e-080e7727a04f",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA321-Guests-PersistentBrowser - Exclude",
+      "Id": "3cf651a0-8c9a-4968-b22b-c0c3e8320e1d",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA330-Guests-NoneGuestApps-BLOCK - Exclude",
+      "Id": "366d02f4-0a46-48ce-8b1b-1da44aa075c6",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA331-Guests-AdminPortals-BLOCK - Exclude",
+      "Id": "c5954e49-c35d-463c-a427-dcdfbc6c387c",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA400-BreakGlassAccounts",
+      "Id": "0a48175f-4eaf-4169-9f45-297c4d3332c1",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA500-ServiceAccounts",
+      "Id": "3ad1bb7e-1fa0-4d27-b258-6690512c4d8e",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA500-ServiceAccounts-StrengthMFA - Exclude",
+      "Id": "48acf851-7f26-4cef-afdc-01abda86ce09",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA520-ServiceAccounts-ContinuousAccessEvaluation - Exclude",
+      "Id": "f9cdfb1b-6798-461b-b319-0b50c7200dea",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "SGU - CSB - CA530-ServiceAccounts-UntrustedLocations-BLOCK - Exclude",
+      "Id": "8addb5bc-29ca-4064-bfde-da7863f9452a",
+      "Type": "Group"
+    },
+    {
+      "DisplayName": "ALLOWED COUNTRIES - SERVICE ACCOUNTS",
+      "Id": "10714eb4-8ad4-4817-b058-cf188effd36f",
+      "Type": "NamedLocation"
+    },
+    {
+      "DisplayName": "ALLOWED NETWORKS - SERVICE ACCOUNTS",
+      "Id": "0b54519c-e268-471a-8ca0-6716959fda6c",
+      "Type": "NamedLocation"
+    },
+    {
+      "DisplayName": "HIGH RISK COUNTRIES",
+      "Id": "18ef076c-41c7-46f2-a40a-404f33df02a6",
+      "Type": "NamedLocation"
+    }
+  ]
+}

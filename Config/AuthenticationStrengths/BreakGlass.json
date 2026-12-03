@@ -1,0 +1,14 @@
+{
+  "id": "8ec250d6-565c-4350-b847-5f5f17aba367",
+  "createdDateTime": "2026-08-13T19:45:50.6387753Z",
+  "modifiedDateTime": "2026-08-13T19:45:50.6387753Z",
+  "displayName": "BreakGlass",
+  "description": "",
+  "policyType": "custom",
+  "requirementsSatisfied": "mfa",
+  "allowedCombinations": [
+    "fido2"
+  ],
+  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('8ec250d6-565c-4350-b847-5f5f17aba367')/combinationConfigurations",
+  "combinationConfigurations": []
+}

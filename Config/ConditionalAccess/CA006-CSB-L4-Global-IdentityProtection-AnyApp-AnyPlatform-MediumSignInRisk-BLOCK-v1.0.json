@@ -1,0 +1,62 @@
+{
+  "id": "18805b84-1270-4da3-abe8-ba8c83b92514",
+  "templateId": null,
+  "displayName": "CA006-CSB-L4-Global-IdentityProtection-AnyApp-AnyPlatform-MediumSignInRisk-BLOCK-v1.0",
+  "createdDateTime": "2026-09-20T08:47:12.5668504Z",
+  "modifiedDateTime": null,
+  "state": "disabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [
+      "medium"
+    ],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "agents": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAgentActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [
+        "0a48175f-4eaf-4169-9f45-297c4d3332c1",
+        "5f5c87d9-f4c4-4568-91aa-93c00fda2b2c"
+      ],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "block"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('18805b84-1270-4da3-abe8-ba8c83b92514')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
+  }
+}
