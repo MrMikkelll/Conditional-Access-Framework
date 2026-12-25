@@ -80,10 +80,6 @@ The sections above are enough to get started. Use the [wiki](https://github.com/
 
 ## Authors
 
-### Philip Ølholm Fredberg Hassing
-Cloud Security Consultant  
-[GitHub](https://github.com/CloudShieldio) · [LinkedIn](https://www.linkedin.com/in/philip-fredberg-hassing/)
-
 ### Mikkel Lyngskov Damgaard
 Junior Cloud Infrastructure Consultant  
 [GitHub](https://github.com/MrMikkelll) · [LinkedIn](https://www.linkedin.com/in/mikkel-damgaard/)
