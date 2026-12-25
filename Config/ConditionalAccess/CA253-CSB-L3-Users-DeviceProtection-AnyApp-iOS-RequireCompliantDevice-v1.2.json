@@ -1,9 +1,9 @@
 {
-  "id": "b18ebc15-e34a-45f2-a821-ac517bc217fe",
+  "id": "5be9313f-a29b-4c5a-b945-24e126e65a76",
   "templateId": null,
-  "displayName": "CA250-CSB-L3-Users-DeviceProtection-AnyApp-Windows-RequireCompliantDevice-v1.1",
-  "createdDateTime": "2026-12-25T11:11:53.4831702Z",
-  "modifiedDateTime": "2026-12-25T14:38:09.9563032Z",
+  "displayName": "CA253-CSB-L3-Users-DeviceProtection-AnyApp-iOS-RequireCompliantDevice-v1.2",
+  "createdDateTime": "2026-12-25T11:11:55.7584482Z",
+  "modifiedDateTime": "2026-12-25T14:39:48.5092446Z",
   "state": "disabled",
   "deletedDateTime": null,
   "partialEnablementStrategy": null,
@@ -17,7 +17,6 @@
     "locations": null,
     "times": null,
     "deviceStates": null,
-    "devices": null,
     "clientApplications": null,
     "agents": null,
     "actionsAndDestinations": null,
@@ -67,7 +66,23 @@
         "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
         "69091246-20e8-4a56-aa4d-066075b2a7a8",
         "fe930be7-5e62-47db-91af-98c3a49a38b1",
-        "11451d60-acb2-45eb-a7d6-43d0f0125c13"
+        "11451d60-acb2-45eb-a7d6-43d0f0125c13",
+        "1981f584-96e9-4a6f-95b0-f522373f8fae",
+        "e00e864a-17c5-4a4b-9c06-f5b95a8d5bd8",
+        "8ac3fc64-6eca-42ea-9e69-59f4c7b60eb2",
+        "8329153b-31d0-4727-b945-745eb3bc5f31",
+        "be2f45a1-457d-42af-a067-6ec1fa63bc45",
+        "fdd7a751-b60b-444a-984c-02652fe8fa1c",
+        "9360feb5-f418-4baa-8175-e2a00bac4301",
+        "99009c4a-3b3f-4957-82a9-9d35e12db77e",
+        "810a2642-a034-447f-a5e8-41beaa378541",
+        "e3973bdf-4987-49ae-837a-ba8e231c7286",
+        "45d8d3c5-c802-45c6-b32a-1d70b5e1e86e",
+        "59d46f88-662b-457b-bceb-5c3809e5908f",
+        "b5a8dcf3-09d5-43a9-a639-8e29ef291470",
+        "744ec460-397e-42ad-a462-8b3f9747a02c",
+        "fc8ad4e2-40e4-4724-8317-bcda7503ecbf",
+        "4ba39ca4-527c-499a-b93d-d9b492c50246"
       ],
       "includeGuestsOrExternalUsers": null,
       "userFilter": null,
@@ -81,9 +96,19 @@
     },
     "platforms": {
       "includePlatforms": [
-        "windows"
+        "iOS"
       ],
       "excludePlatforms": []
+    },
+    "devices": {
+      "includeDeviceStates": [],
+      "excludeDeviceStates": [],
+      "includeDevices": [],
+      "excludeDevices": [],
+      "deviceFilter": {
+        "mode": "include",
+        "rule": "device.deviceOwnership -eq \"Company\""
+      }
     }
   },
   "grantControls": {
@@ -93,7 +118,7 @@
     ],
     "customAuthenticationFactors": [],
     "termsOfUse": [],
-    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('b18ebc15-e34a-45f2-a821-ac517bc217fe')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('5be9313f-a29b-4c5a-b945-24e126e65a76')/grantControls/authenticationStrength/$entity",
     "authenticationStrength": null
   }
 }
