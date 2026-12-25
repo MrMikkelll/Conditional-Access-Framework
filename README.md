@@ -76,6 +76,7 @@ The sections above are enough to get started. Use the [wiki](https://github.com/
 | [Exclusions](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Exclusions) | Break glass, persona groups, and category excludes |
 | [Named locations](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Named-Locations) | Country and network lists |
 | [Naming](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Naming) | `CSB`, `L#`, versioning |
+| [Changelog](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Changelog) | Changes from the original CloudShield baseline |
 
 ## Authors
 
