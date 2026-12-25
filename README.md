@@ -84,6 +84,10 @@ The sections above are enough to get started. Use the [wiki](https://github.com/
 Junior Cloud Infrastructure Consultant  
 [GitHub](https://github.com/MrMikkelll) · [LinkedIn](https://www.linkedin.com/in/mikkel-damgaard/)
 
+## Credits
+
+Philip Ølholm Fredberg Hassing contributed security perspectives, ideas, and improvements along the way.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
