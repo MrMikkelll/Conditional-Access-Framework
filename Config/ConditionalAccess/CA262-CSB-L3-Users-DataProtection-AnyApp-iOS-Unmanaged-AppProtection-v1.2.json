@@ -1,20 +1,19 @@
 {
-  "id": "9da392c3-19ee-4e07-9933-11b648c03bc8",
+  "id": "3a720eb2-1a43-49ee-b743-2ce03148de1f",
   "templateId": null,
-  "displayName": "CA260-CSB-L3-Users-DataProtection-Office365-AnyPlatform-Browser-Unmanaged-AppEnforcedRestrictions-v1.0",
-  "createdDateTime": "2026-12-03T14:02:02.889578Z",
-  "modifiedDateTime": "2026-12-25T14:41:09.567535Z",
+  "displayName": "CA262-CSB-L3-Users-DataProtection-AnyApp-iOS-Unmanaged-AppProtection-v1.2",
+  "createdDateTime": "2026-12-25T11:11:57.183152Z",
+  "modifiedDateTime": "2026-12-25T14:41:56.7065237Z",
   "state": "disabled",
   "deletedDateTime": null,
-  "grantControls": null,
   "partialEnablementStrategy": null,
+  "sessionControls": null,
   "conditions": {
     "userRiskLevels": [],
     "signInRiskLevels": [],
     "clientAppTypes": [
-      "browser"
+      "mobileAppsAndDesktopClients"
     ],
-    "platforms": null,
     "locations": null,
     "times": null,
     "deviceStates": null,
@@ -23,8 +22,7 @@
     "actionsAndDestinations": null,
     "applications": {
       "includeApplications": [
-        "00000003-0000-0ff1-ce00-000000000000",
-        "00000002-0000-0ff1-ce00-000000000000"
+        "All"
       ],
       "excludeApplications": [],
       "includeUserActions": [],
@@ -71,14 +69,20 @@
         "11451d60-acb2-45eb-a7d6-43d0f0125c13"
       ],
       "includeGuestsOrExternalUsers": null,
+      "userFilter": null,
       "excludeGuestsOrExternalUsers": {
         "guestOrExternalUserTypes": "internalGuest,b2bCollaborationGuest,b2bCollaborationMember,b2bDirectConnectUser,otherExternalUser,serviceProvider",
         "externalTenants": {
           "@odata.type": "#microsoft.graph.conditionalAccessAllExternalTenants",
           "membershipKind": "all"
         }
-      },
-      "userFilter": null
+      }
+    },
+    "platforms": {
+      "includePlatforms": [
+        "iOS"
+      ],
+      "excludePlatforms": []
     },
     "devices": {
       "includeDeviceStates": [],
@@ -91,17 +95,14 @@
       }
     }
   },
-  "sessionControls": {
-    "disableResilienceDefaults": null,
-    "cloudAppSecurity": null,
-    "signInFrequency": null,
-    "persistentBrowser": null,
-    "continuousAccessEvaluation": null,
-    "secureSignInSession": null,
-    "blockSensitiveActions": null,
-    "humanApproval": null,
-    "applicationEnforcedRestrictions": {
-      "isEnabled": true
-    }
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "compliantApplication"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('3a720eb2-1a43-49ee-b743-2ce03148de1f')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
   }
 }

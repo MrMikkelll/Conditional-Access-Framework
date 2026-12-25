@@ -41,7 +41,7 @@ Levels are a **recommended rollout order** — our opinion on what to enable fir
 | **4** | Prefer security over short workability hits |
 | **5** | Maximum foundation for large or high-assurance orgs (guest app / admin-portal blocks) |
 
-Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (35 policies).
+Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (36 policies).
 
 ## Deploy this baseline
 
@@ -58,7 +58,7 @@ Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (35 po
 5. Add automation / service accounts to `CSB - CA - Persona - ServiceAccounts` if you use that persona.  
 6. Set the Conditional Access policies you want to use to **Report-only**. Leave them there for **at least one month** before activating. Start with **Level 1**, then advance level by level.  
 7. **Analyze** policy impact in Microsoft Entra ID (sign-in logs / What If / insights).  
-8. Complete extra **SharePoint / OneDrive** settings before enforcing CA260 app-enforced restrictions.  
+8. Complete extra **SharePoint / OneDrive** settings before enforcing CA261 app-enforced restrictions.  
 9. **Activate** the policies (On) when the impact looks acceptable.
 
 More detail if you need it: [Deploy (wiki)](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Deploy).

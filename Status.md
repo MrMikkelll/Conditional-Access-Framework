@@ -8,8 +8,8 @@ Changed all to Auth Strength MFA
 Renamed all groups to match. 
 Added RegisterSecurity Information CA policy
 
-CA060 - Der skal laves ekstra ting i sharepoint for at den virker 
-CA001 - Guest skal være ekskluderet.
+CA261 - Der skal laves ekstra ting i sharepoint for at den virker 
+CA000 - Guest skal være ekskluderet.
 
 # CA 100 - Admins
 
