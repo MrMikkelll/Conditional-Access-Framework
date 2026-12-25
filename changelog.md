@@ -249,6 +249,7 @@
 | Original `v1.0` | 12-hour guest sign-in frequency. Break glass and a per-policy exclude group. |
 | `v1.1` | Exclude groups are now only the break-glass group. |
 | `v1.2` | Renamed policy and group prefix to `DMG`. |
+| `v1.3` | Sign-in frequency changed from 12 hours to 10 hours. |
 
 ### CA321-DMG-L2-Guests-SessionProtection-AnyApp-AnyPlatform-PersistentBrowser
 
