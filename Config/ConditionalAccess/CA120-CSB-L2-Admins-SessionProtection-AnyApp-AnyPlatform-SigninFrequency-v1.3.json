@@ -1,7 +1,7 @@
 {
   "id": "a63a4238-81bd-4eb4-8c91-3124b2d448d1",
   "templateId": null,
-  "displayName": "CA120-CSB-L2-Admins-SessionProtection-AnyApp-AnyPlatform-SigninFrequency-v1.2",
+  "displayName": "CA120-CSB-L2-Admins-SessionProtection-AnyApp-AnyPlatform-SigninFrequency-v1.3",
   "createdDateTime": "2026-12-03T14:02:05.3744562Z",
   "modifiedDateTime": "2026-12-25T14:32:56.1289708Z",
   "state": "disabled",
@@ -98,7 +98,7 @@
     "blockSensitiveActions": null,
     "humanApproval": null,
     "signInFrequency": {
-      "value": 9,
+      "value": 10,
       "type": "hours",
       "authenticationType": "primaryAndSecondaryAuthentication",
       "frequencyInterval": "timeBased",

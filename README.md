@@ -41,7 +41,7 @@ Levels are a **recommended rollout order** — our opinion on what to enable fir
 | **4** | Prefer security over short workability hits |
 | **5** | Maximum foundation for large or high-assurance orgs (guest app / admin-portal blocks) |
 
-Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (36 policies).
+Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (37 policies).
 
 ## Deploy this baseline
 

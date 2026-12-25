@@ -1,7 +1,7 @@
 {
   "id": "ad0ddbad-ef98-4bf8-bed0-fd8b1b63bcf6",
   "templateId": null,
-  "displayName": "CA220-CSB-L3-Users-SessionProtection-AnyApp-AnyPlatform-Unmanaged-SigninFrequency-v1.2",
+  "displayName": "CA220-CSB-L3-Users-SessionProtection-AnyApp-AnyPlatform-Unmanaged-SigninFrequency-v1.3",
   "createdDateTime": "2026-12-03T14:01:56.2747937Z",
   "modifiedDateTime": "2026-12-25T14:36:46.2326675Z",
   "state": "disabled",
