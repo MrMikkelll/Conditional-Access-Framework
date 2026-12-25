@@ -1,0 +1,108 @@
+{
+  "id": "a63a4238-81bd-4eb4-8c91-3124b2d448d1",
+  "templateId": null,
+  "displayName": "CA120-DMG-L2-Admins-SessionProtection-AnyApp-AnyPlatform-SigninFrequency-v1.4",
+  "createdDateTime": "2026-12-03T14:02:05.3744562Z",
+  "modifiedDateTime": "2026-12-25T14:32:56.1289708Z",
+  "state": "disabled",
+  "deletedDateTime": null,
+  "grantControls": null,
+  "partialEnablementStrategy": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "agents": null,
+    "actionsAndDestinations": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAgentActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [
+        "6f3093ba-65d4-46b1-bb2f-2ef565ecbda3",
+        "96b86c6d-0e5e-4c9d-919f-d088a225d00c"
+      ],
+      "includeRoles": [
+        "c4e39bd9-1100-46d3-8c65-fb160da0071f",
+        "b0f54661-2d74-4c50-afa3-1ec803f12efe",
+        "b1be1c3e-b65d-4f19-8427-f6fa0d97feb9",
+        "29232cdf-9323-42fd-ade2-1d097af3e4de",
+        "62e90394-69f5-4237-9190-012177145e10",
+        "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+        "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+        "3a2c62db-5318-420d-8d74-23affee5d9d5",
+        "194ae4cb-b126-40b2-bd5b-6091b380977d",
+        "fe930be7-5e62-47db-91af-98c3a49a38b1",
+        "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+        "db506228-d27e-4b7d-95e5-295956d6615f",
+        "6b942400-691f-4bf0-9d12-d8a254a2baf5",
+        "d2562ede-74db-457e-a7b6-544e236ebb61",
+        "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+        "b6a27b2b-f905-4b2e-81b5-0d90e0ef1fdb",
+        "1707125e-0aa2-4d4d-8655-a7c786c76a25",
+        "966707d0-3269-4727-9be2-8c3a10f19b9d",
+        "69091246-20e8-4a56-aa4d-066075b2a7a8",
+        "11451d60-acb2-45eb-a7d6-43d0f0125c13",
+        "158c047a-c907-4556-b7ef-446551a6b5f7",
+        "7be44c8a-adaf-4e2a-84d6-ab2649e08a13",
+        "e8611ab8-c189-46e8-94e1-60213ab1f814",
+        "e93e3737-fa85-474a-aee4-7d3fb86510f3",
+        "1981f584-96e9-4a6f-95b0-f522373f8fae",
+        "e00e864a-17c5-4a4b-9c06-f5b95a8d5bd8",
+        "8ac3fc64-6eca-42ea-9e69-59f4c7b60eb2",
+        "8329153b-31d0-4727-b945-745eb3bc5f31",
+        "be2f45a1-457d-42af-a067-6ec1fa63bc45",
+        "fdd7a751-b60b-444a-984c-02652fe8fa1c",
+        "9360feb5-f418-4baa-8175-e2a00bac4301",
+        "99009c4a-3b3f-4957-82a9-9d35e12db77e",
+        "810a2642-a034-447f-a5e8-41beaa378541",
+        "e3973bdf-4987-49ae-837a-ba8e231c7286",
+        "45d8d3c5-c802-45c6-b32a-1d70b5e1e86e",
+        "59d46f88-662b-457b-bceb-5c3809e5908f",
+        "b5a8dcf3-09d5-43a9-a639-8e29ef291470",
+        "744ec460-397e-42ad-a462-8b3f9747a02c",
+        "fc8ad4e2-40e4-4724-8317-bcda7503ecbf",
+        "4ba39ca4-527c-499a-b93d-d9b492c50246"
+      ],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null,
+      "userFilter": null
+    }
+  },
+  "sessionControls": {
+    "disableResilienceDefaults": null,
+    "applicationEnforcedRestrictions": null,
+    "cloudAppSecurity": null,
+    "persistentBrowser": null,
+    "continuousAccessEvaluation": null,
+    "secureSignInSession": null,
+    "blockSensitiveActions": null,
+    "humanApproval": null,
+    "signInFrequency": {
+      "value": 10,
+      "type": "hours",
+      "authenticationType": "primaryAndSecondaryAuthentication",
+      "frequencyInterval": "timeBased",
+      "isEnabled": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cf041e82-8868-47c2-b69b-fae980b3171f",
+  "templateId": null,
+  "displayName": "CA400-DMG-L1-BreakGlass-IdentityProtection-AnyApp-AnyPlatform-StrengthBreakGlass-v1.2",
+  "createdDateTime": "2026-12-03T14:02:13.1264585Z",
+  "modifiedDateTime": null,
+  "state": "disabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "agents": null,
+    "actionsAndDestinations": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAgentActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [
+        "6f3093ba-65d4-46b1-bb2f-2ef565ecbda3"
+      ],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null,
+      "userFilter": null
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('cf041e82-8868-47c2-b69b-fae980b3171f')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": {
+      "id": "1486a671-ed1f-4437-bcf5-d9a1560e9c8d",
+      "createdDateTime": "2026-08-09T16:24:05.407293Z",
+      "modifiedDateTime": "2026-08-09T16:24:05.407293Z",
+      "displayName": "BreakGlass",
+      "description": "",
+      "policyType": "custom",
+      "requirementsSatisfied": "mfa",
+      "allowedCombinations": [
+        "fido2"
+      ],
+      "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('cf041e82-8868-47c2-b69b-fae980b3171f')/grantControls/authenticationStrength/combinationConfigurations",
+      "combinationConfigurations": []
+    }
+  }
+}

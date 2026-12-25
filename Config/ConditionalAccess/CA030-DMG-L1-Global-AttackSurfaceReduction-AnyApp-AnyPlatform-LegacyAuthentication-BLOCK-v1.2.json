@@ -1,0 +1,63 @@
+{
+  "id": "0e72c445-1c44-4cfa-875a-cfd2ad60102c",
+  "templateId": null,
+  "displayName": "CA030-DMG-L1-Global-AttackSurfaceReduction-AnyApp-AnyPlatform-LegacyAuthentication-BLOCK-v1.2",
+  "createdDateTime": "2026-12-03T14:01:57.8170682Z",
+  "modifiedDateTime": "2026-12-25T14:28:25.1404126Z",
+  "state": "disabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "exchangeActiveSync",
+      "other"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "agents": null,
+    "actionsAndDestinations": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAgentActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [
+        "6f3093ba-65d4-46b1-bb2f-2ef565ecbda3",
+        "2962b078-e11a-4a1e-bb88-cf36baaa8d0d"
+      ],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null,
+      "userFilter": null
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "block"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('0e72c445-1c44-4cfa-875a-cfd2ad60102c')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
+  }
+}

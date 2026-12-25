@@ -23,7 +23,7 @@ Added RegisterSecurity Information CA policy
 
 
 # Naming Standard
-CA000-CSB-LVL1-Global-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA-v1.0
+CA000-DMG-LVL1-Global-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA-v1.0
 
 CA{N=Persona}{PolicyNumb}
 

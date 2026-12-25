@@ -1,11 +1,11 @@
-# CloudShield Conditional Access Baseline
+# Damgaard Conditional Access Baseline
 
 A Microsoft Entra Conditional Access baseline as code. Policies, groups, named locations, and authentication strengths live under [`Config/`](Config/) so you can version, review, and deploy the same guardrails across tenants.
 
 The baseline is organized by **personas** (who a policy protects) and **levels** (recommended rollout order). Inspired by [j0eyv/ConditionalAccessBaseline](https://github.com/j0eyv/ConditionalAccessBaseline) and Microsoft Conditional Access for Zero Trust guidance.
 
 > [!IMPORTANT]
-> Add emergency access accounts to **`CSB - CA - Persona - BreakGlassAccounts`** before enabling policies.
+> Add emergency access accounts to **`DMG - CA - Persona - BreakGlassAccounts`** before enabling policies.
 
 ## Start here
 
@@ -54,8 +54,8 @@ Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (37 po
 | **CA Importer** | [ca-importer.mikkeldamgaard.dk](https://ca-importer.mikkeldamgaard.dk) |
 | **IntuneManagement** | [Micke-K/IntuneManagement](https://github.com/Micke-K/IntuneManagement) |
 
-4. Create **break-glass** accounts (or reuse existing ones) and add them to `CSB - CA - Persona - BreakGlassAccounts`.  
-5. Add automation / service accounts to `CSB - CA - Persona - ServiceAccounts` if you use that persona.  
+4. Create **break-glass** accounts (or reuse existing ones) and add them to `DMG - CA - Persona - BreakGlassAccounts`.  
+5. Add automation / service accounts to `DMG - CA - Persona - ServiceAccounts` if you use that persona.  
 6. Set the Conditional Access policies you want to use to **Report-only**. Leave them there for **at least one month** before activating. Start with **Level 1**, then advance level by level.  
 7. **Analyze** policy impact in Microsoft Entra ID (sign-in logs / What If / insights).  
 8. Complete extra **SharePoint / OneDrive** settings before enforcing CA261 app-enforced restrictions.  
@@ -75,8 +75,8 @@ The sections above are enough to get started. Use the [wiki](https://github.com/
 | [Deploy](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Deploy) | Full deploy order: import, report-only, analyze, activate |
 | [Exclusions](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Exclusions) | Break glass, persona groups, and category excludes |
 | [Named locations](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Named-Locations) | Country and network lists |
-| [Naming](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Naming) | `CSB`, `L#`, versioning |
-| [Changelog](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Changelog) | Changes from the original CloudShield baseline |
+| [Naming](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Naming) | `DMG`, `L#`, versioning |
+| [Changelog](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Changelog) | Changes from the original Damgaard baseline |
 
 ## Authors
 
