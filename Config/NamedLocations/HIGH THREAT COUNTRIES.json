@@ -1,7 +1,7 @@
 {
   "@odata.type": "#microsoft.graph.countryNamedLocation",
   "id": "183397d3-3b40-4946-9f16-94cbdd794342",
-  "displayName": "HIGH RISK COUNTRIES",
+  "displayName": "HIGH THREAT COUNTRIES",
   "modifiedDateTime": "2026-08-09T16:24:04.3908282Z",
   "createdDateTime": "2026-08-09T16:24:04.3908282Z",
   "deletedDateTime": null,

@@ -12,7 +12,7 @@
     "userRiskLevels": [],
     "signInRiskLevels": [],
     "clientAppTypes": [
-      "all"
+      "browser"
     ],
     "platforms": null,
     "locations": null,

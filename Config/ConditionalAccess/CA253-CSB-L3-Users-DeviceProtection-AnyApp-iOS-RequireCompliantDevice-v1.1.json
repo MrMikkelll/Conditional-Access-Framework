@@ -91,7 +91,7 @@
       "excludeDevices": [],
       "deviceFilter": {
         "mode": "include",
-        "rule": "device.deviceOwnership -eq \"Company\" -and device.isCompliant -eq True"
+        "rule": "device.deviceOwnership -eq \"Company\""
       }
     }
   },

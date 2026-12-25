@@ -13,7 +13,7 @@
       "Type": "AuthenticationStrength"
     },
     {
-      "DisplayName": " CSB - CA - Exclusion - Multifactor Authentication",
+      "DisplayName": "CSB - CA - Exclusion - Multifactor Authentication",
       "Id": "a34b97e9-f4bb-4bbf-b575-dd5786a8c514",
       "Type": "Group"
     },
@@ -68,7 +68,7 @@
       "Type": "NamedLocation"
     },
     {
-      "DisplayName": "HIGH RISK COUNTRIES",
+      "DisplayName": "HIGH THREAT COUNTRIES",
       "Id": "183397d3-3b40-4946-9f16-94cbdd794342",
       "Type": "NamedLocation"
     }
