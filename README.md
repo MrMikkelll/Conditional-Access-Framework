@@ -61,21 +61,21 @@ Source of truth: [`Config/ConditionalAccess/`](Config/ConditionalAccess/) (35 po
 8. Complete extra **SharePoint / OneDrive** settings before enforcing CA260 app-enforced restrictions.  
 9. **Activate** the policies (On) when the impact looks acceptable.
 
-More detail if you need it: [Deploy](wiki/Deploy.md) · [Deploy (GitHub wiki)](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Deploy).
+More detail if you need it: [Deploy (wiki)](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Deploy).
 
 ## Optional deeper docs
 
-The sections above are enough to get started. Use the [wiki in this repo](wiki/Home.md) or the [GitHub wiki](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki) when you need more detail.
+The sections above are enough to get started. Use the [wiki](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki) when you need more detail.
 
 | Doc | Description |
 |-----|-------------|
-| [Personas](wiki/Personas.md) | Who each band protects (000–600) |
-| [Levels](wiki/Levels.md) | Where to start (1 → 5) |
-| [Policies](wiki/Policies.md) | Catalog by level and persona |
-| [Deploy](wiki/Deploy.md) | Full deploy order: import, report-only, analyze, activate |
-| [Exclusions](wiki/Exclusions.md) | Break glass, persona groups, and category excludes |
-| [Named locations](wiki/Named-Locations.md) | Country and network lists |
-| [Naming](wiki/Naming.md) | `CSB`, `L#`, versioning |
+| [Personas](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Personas) | Who each band protects (000–600) |
+| [Levels](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Levels) | Where to start (1 → 5) |
+| [Policies](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Policies) | Catalog by level and persona |
+| [Deploy](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Deploy) | Full deploy order: import, report-only, analyze, activate |
+| [Exclusions](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Exclusions) | Break glass, persona groups, and category excludes |
+| [Named locations](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Named-Locations) | Country and network lists |
+| [Naming](https://github.com/MrMikkelll/Conditional-Access-Framework/wiki/Naming) | `CSB`, `L#`, versioning |
 
 ## Authors
 
