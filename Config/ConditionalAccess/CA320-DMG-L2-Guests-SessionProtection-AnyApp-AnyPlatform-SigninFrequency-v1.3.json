@@ -1,7 +1,7 @@
 {
   "id": "f54dc1d7-997e-40ca-9518-43f42c5cd5ad",
   "templateId": null,
-  "displayName": "CA320-DMG-L2-Guests-SessionProtection-AnyApp-AnyPlatform-SigninFrequency-v1.2",
+  "displayName": "CA320-DMG-L2-Guests-SessionProtection-AnyApp-AnyPlatform-SigninFrequency-v1.3",
   "createdDateTime": "2026-12-03T14:02:09.8840472Z",
   "modifiedDateTime": null,
   "state": "disabled",
@@ -62,7 +62,7 @@
     "blockSensitiveActions": null,
     "humanApproval": null,
     "signInFrequency": {
-      "value": 12,
+      "value": 10,
       "type": "hours",
       "authenticationType": "primaryAndSecondaryAuthentication",
       "frequencyInterval": "timeBased",
