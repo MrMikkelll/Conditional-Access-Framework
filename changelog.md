@@ -1,5 +1,7 @@
 # Changelog
 
+## 000 Global
+
 ### CA000-CSB-L3-Global-IdentityProtection-RegisterSecurityInfo-AnyPlatform-StrengthMFA
 
 | Version | Changes |
@@ -59,6 +61,8 @@
 | Original `v1.0` | MFA when registering or joining a device. Break glass and a per-policy exclude group. |
 | `v1.1` | Exclude groups are now only the break-glass group. |
 
+## 100 Admins
+
 ### CA100-CSB-L2-Admins-IdentityProtection-AnyApp-AnyPlatform-StrengthPhishingResistantMFA
 
 | Version | Changes |
@@ -96,6 +100,8 @@
 |---------|---------|
 | Original `v1.0` | Disable authentication resilience defaults for 24 admin roles. Break glass and a per-policy exclude group. |
 | `v1.1` | Exclude groups are now only the break-glass group. Admin role list expanded from 24 to 40. |
+
+## 200 Users
 
 ### CA200-CSB-L1-Users-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA
 
@@ -200,6 +206,8 @@
 | `CA262` `v1.2` | Number changed from `CA261` to `CA262`. |
 | `CA262` `v1.3` | Admin exclude list expanded from 24 to 40. |
 
+## 300 Guests
+
 ### CA300-CSB-L1-Guests-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA
 
 | Version | Changes |
@@ -235,6 +243,8 @@
 | Original `v1.0` | Block guests from Microsoft admin portals. Break glass and a per-policy exclude group. |
 | `v1.1` | Exclude groups are now only the break-glass group. |
 
+## 400 Break glass
+
 ### CA400-CSB-L1-BreakGlass-IdentityProtection-AnyApp-AnyPlatform-StrengthBreakGlass
 
 | Version | Changes |
@@ -255,6 +265,8 @@
 |---------|---------|
 | Original `v1.0` | Never-persistent browser. Client apps `all`. |
 | `v1.1` | Client apps changed to `browser`. Include group renamed to `CSB - CA - Persona - BreakGlassAccounts`. |
+
+## 500 Service accounts
 
 ### CA500-CSB-L2-ServiceAccounts-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA
 
