@@ -21,6 +21,7 @@ Added RegisterSecurity Information CA policy
 
 # CA300 - Guests
 
+
 # Naming Standard
 CA000-CSB-LVL1-Global-IdentityProtection-AnyApp-AnyPlatform-StrengthMFA-v1.0
 
@@ -36,12 +37,17 @@ CA{N=Persona}{PolicyNumb}
 
 # Persona Descriptions: 
 - 000 Global
- - These policies in general will apply to all persona groups, see them as catch all polcies, there will be exclusions but those will be very thought out, as these are bare minimum restrictions everyone at least has to follow, then other personas might put on higher restrictions
-- 100 Admins 
+ - These policies are designed to apply across all personas within the tenant. BreakGlass accounts are the only general exception and should be excluded where necessary to preserve emergency access. As a general rule, accounts should not be excluded from Global policies unless there is a specific and documented reason. 
+- 100 Admins
+ - This persona targets accounts assigned privileged Microsoft Entra ID roles. It includes both internal administrators and external service providers, such as consultants or partners, if their accounts hold the relevant privileged roles within the tenant.
 - 200 Users
-- 300 Guests 
+ - This persona targets all user accounts with the **Member** user type in the tenant. This includes accounts with Member status regardless of whether they belong to internal users or external identities. Consequently, guest-origin accounts configured with the Member user type are also included. 
+- 300 Guests
+ - This persona targets all accounts with the **Guest** user type in the tenant, regardless of their origin or affiliation. This includes external collaborators, partners, suppliers and other invited users. 
 - 400 Break glass
+ - This persona is reserved for dedicated emergency access accounts. These accounts are excluded from general Conditional Access policies and are only targeted by policies specifically designed for the BreakGlass persona. This ensures that emergency access remains available if standard authentication or security controls become unavailable.
 - 500 Service Accounts
+ - This persona targets specifically designated user accounts used for service-related purposes. These accounts may have unique operational requirements and limitations, such as an inability to perform interactive MFA. They should therefore be governed by dedicated Conditional Access policies and only excluded from general policies where a documented technical or operational requirement justifies the exception. 
 - 600 Agents
 
 

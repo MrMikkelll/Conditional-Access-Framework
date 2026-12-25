@@ -1,7 +1,7 @@
 {
-  "id": "56e16de2-f517-451c-a0b4-5ae74bd4de12",
-  "createdDateTime": "2026-08-13T19:45:51.3352802Z",
-  "modifiedDateTime": "2026-08-13T19:45:51.3352802Z",
+  "id": "886d2dd9-8b5e-47bf-8cc0-c0ddaf402e1e",
+  "createdDateTime": "2026-08-09T16:24:06.2213022Z",
+  "modifiedDateTime": "2026-08-09T16:24:06.2213022Z",
   "displayName": "Phishing-resistant MFA or TAP",
   "description": "Phishing-resistant MFA or TAP",
   "policyType": "custom",
@@ -13,6 +13,6 @@
     "temporaryAccessPassOneTime",
     "temporaryAccessPassMultiUse"
   ],
-  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('56e16de2-f517-451c-a0b4-5ae74bd4de12')/combinationConfigurations",
+  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('886d2dd9-8b5e-47bf-8cc0-c0ddaf402e1e')/combinationConfigurations",
   "combinationConfigurations": []
 }

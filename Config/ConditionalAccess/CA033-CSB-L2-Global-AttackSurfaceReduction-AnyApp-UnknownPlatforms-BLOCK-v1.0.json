@@ -1,8 +1,8 @@
 {
-  "id": "3137bc6e-9715-4ee8-ab43-751f45cac832",
+  "id": "6d19f601-b3c9-4e59-8004-e2757790bf84",
   "templateId": null,
   "displayName": "CA033-CSB-L2-Global-AttackSurfaceReduction-AnyApp-UnknownPlatforms-BLOCK-v1.0",
-  "createdDateTime": "2026-08-13T19:46:00.4240129Z",
+  "createdDateTime": "2026-12-03T14:02:00.1698245Z",
   "modifiedDateTime": null,
   "state": "disabled",
   "deletedDateTime": null,
@@ -20,6 +20,7 @@
     "devices": null,
     "clientApplications": null,
     "agents": null,
+    "actionsAndDestinations": null,
     "applications": {
       "includeApplications": [
         "All"
@@ -37,13 +38,13 @@
       "excludeUsers": [],
       "includeGroups": [],
       "excludeGroups": [
-        "0a48175f-4eaf-4169-9f45-297c4d3332c1",
-        "181de037-ac7d-496b-bfd6-9754ad37bd09"
+        "6f3093ba-65d4-46b1-bb2f-2ef565ecbda3"
       ],
       "includeRoles": [],
       "excludeRoles": [],
       "includeGuestsOrExternalUsers": null,
-      "excludeGuestsOrExternalUsers": null
+      "excludeGuestsOrExternalUsers": null,
+      "userFilter": null
     },
     "platforms": {
       "includePlatforms": [
@@ -66,7 +67,7 @@
     ],
     "customAuthenticationFactors": [],
     "termsOfUse": [],
-    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('3137bc6e-9715-4ee8-ab43-751f45cac832')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('6d19f601-b3c9-4e59-8004-e2757790bf84')/grantControls/authenticationStrength/$entity",
     "authenticationStrength": null
   }
 }

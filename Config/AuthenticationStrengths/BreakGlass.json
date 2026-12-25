@@ -1,7 +1,7 @@
 {
-  "id": "8ec250d6-565c-4350-b847-5f5f17aba367",
-  "createdDateTime": "2026-08-13T19:45:50.6387753Z",
-  "modifiedDateTime": "2026-08-13T19:45:50.6387753Z",
+  "id": "1486a671-ed1f-4437-bcf5-d9a1560e9c8d",
+  "createdDateTime": "2026-08-09T16:24:05.407293Z",
+  "modifiedDateTime": "2026-08-09T16:24:05.407293Z",
   "displayName": "BreakGlass",
   "description": "",
   "policyType": "custom",
@@ -9,6 +9,6 @@
   "allowedCombinations": [
     "fido2"
   ],
-  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('8ec250d6-565c-4350-b847-5f5f17aba367')/combinationConfigurations",
+  "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#policies/authenticationStrengthPolicies('1486a671-ed1f-4437-bcf5-d9a1560e9c8d')/combinationConfigurations",
   "combinationConfigurations": []
 }

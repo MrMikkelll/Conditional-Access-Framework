@@ -1,9 +1,9 @@
 {
-  "id": "b7576d96-3b58-4ce7-8a94-89ad57947e8d",
+  "id": "f5491512-04db-4801-93a8-47796a079e09",
   "templateId": null,
   "displayName": "CA251-CSB-L3-Users-DeviceProtection-AnyApp-MacOS-RequireCompliantDevice-v1.0",
-  "createdDateTime": "2026-08-13T19:46:09.6979447Z",
-  "modifiedDateTime": null,
+  "createdDateTime": "2026-12-25T11:11:54.2328068Z",
+  "modifiedDateTime": "2026-12-25T14:38:47.4748358Z",
   "state": "disabled",
   "deletedDateTime": null,
   "partialEnablementStrategy": null,
@@ -20,6 +20,7 @@
     "devices": null,
     "clientApplications": null,
     "agents": null,
+    "actionsAndDestinations": null,
     "applications": {
       "includeApplications": [
         "All"
@@ -37,8 +38,9 @@
       "excludeUsers": [],
       "includeGroups": [],
       "excludeGroups": [
-        "0a48175f-4eaf-4169-9f45-297c4d3332c1",
-        "95ac52f5-10a9-44ed-97c7-2a9bce2cfdda"
+        "6f3093ba-65d4-46b1-bb2f-2ef565ecbda3",
+        "41255d28-c1ca-43a2-96d3-9714d602fff5",
+        "1538e5f4-b934-4d90-b4e3-cb1839407ac5"
       ],
       "includeRoles": [],
       "excludeRoles": [
@@ -68,6 +70,7 @@
         "11451d60-acb2-45eb-a7d6-43d0f0125c13"
       ],
       "includeGuestsOrExternalUsers": null,
+      "userFilter": null,
       "excludeGuestsOrExternalUsers": {
         "guestOrExternalUserTypes": "internalGuest,b2bCollaborationGuest,b2bCollaborationMember,b2bDirectConnectUser,otherExternalUser,serviceProvider",
         "externalTenants": {
@@ -90,7 +93,7 @@
     ],
     "customAuthenticationFactors": [],
     "termsOfUse": [],
-    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('b7576d96-3b58-4ce7-8a94-89ad57947e8d')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('f5491512-04db-4801-93a8-47796a079e09')/grantControls/authenticationStrength/$entity",
     "authenticationStrength": null
   }
 }
