@@ -235,6 +235,7 @@
 |---------|---------|
 | Original `v1.0` | Block guests from apps except Office 365 and My Apps. Guest types omitted `serviceProvider`. Break glass and a per-policy exclude group. |
 | `v1.2` | Guest types include `serviceProvider`. Exclude groups are now only the break-glass group. Allowed apps also include Microsoft Invitation Acceptance Portal, My Sign-ins, and Microsoft Intune Enrollment. |
+| `v1.3` | Allowed apps restored to Office 365 and My Apps. |
 
 ### CA331-CSB-L5-Guests-AttackSurfaceReduction-AdminPortals-AnyPlatform-BLOCK
 

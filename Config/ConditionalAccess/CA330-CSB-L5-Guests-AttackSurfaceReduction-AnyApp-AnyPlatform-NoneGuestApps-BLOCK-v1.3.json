@@ -1,7 +1,7 @@
 {
   "id": "96832352-6e42-4638-9429-e964058e80ab",
   "templateId": null,
-  "displayName": "CA330-CSB-L5-Guests-AttackSurfaceReduction-AnyApp-AnyPlatform-NoneGuestApps-BLOCK-v1.2",
+  "displayName": "CA330-CSB-L5-Guests-AttackSurfaceReduction-AnyApp-AnyPlatform-NoneGuestApps-BLOCK-v1.3",
   "createdDateTime": "2026-12-03T14:02:11.4730156Z",
   "modifiedDateTime": null,
   "state": "disabled",
@@ -28,10 +28,7 @@
       ],
       "excludeApplications": [
         "2793995e-0a7d-40d7-bd35-6968ba142197",
-        "Office365",
-        "4660504c-45b3-4674-a709-71951a6b0763",
-        "19db86c3-b2b9-44cc-b339-36da233a3be2",
-        "d4ebce55-015a-49b5-a083-c84d1797ae8c"
+        "Office365"
       ],
       "includeUserActions": [],
       "includeAgentActions": [],
